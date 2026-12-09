@@ -1,8 +1,12 @@
 {
     // Interface:
     "workbench.startupEditor": "none",
-    "workbench.colorTheme": "Ayu Mirage Bordered",
-    "workbench.iconTheme": "ayu",
+    "workbench.colorTheme": "Dark Modern",
+    "editor.tokenColorCustomizations": {
+        "comments": "#B4BEFE",
+    },
+    "workbench.iconTheme": "material-icon-theme",
+    "material-icon-theme.hidesExplorerArrows": true,
     "workbench.productIconTheme": "icons-carbon",
     "workbench.browser.showInTitleBar": false,
     "workbench.layoutControl.enabled": false,
@@ -13,29 +17,39 @@
     "breadcrumbs.enabled": false,
 
     // Editor:
-    "editor.fontFamily": "JetBrainsMono Nerd Font Mono",
+    "editor.fontFamily": "psudoFont Liga Mono",
     "chat.fontFamily": "default",
     "editor.fontSize": 16,
     "editor.lineHeight": 1.4,
-    "editor.tabSize": 2,
-    "editor.insertSpaces": true,
+    "editor.tabSize": 6,
+    "editor.insertSpaces": false,
     "editor.cursorStyle": "line-thin",
     "editor.fontLigatures": true,
     "editor.guides.indentation": false,
     "editor.guides.bracketPairs": false,
     "editor.scrollBeyondLastLine": false,
+    "editor.unicodeHighlight.nonBasicASCII": false,
 
-    // Formatadores:
+    // Nushell - Formatação:
+    "nushellLanguageServer.nushellExecutablePath": "nu",
+    "[nushell]": {
+        "files.eol": "\n",
+        "editor.tabSize": 4,
+        "editor.insertSpaces": true,
+        "editor.formatOnSave": true,
+        "editor.defaultFormatter": "TheNuProjectContributors.vscode-nushell-lang",
+    },
+
+    // YAML - Formatação:
     "yaml.format.enable": true,
     "yaml.format.singleQuote": false,
     "yaml.schemaStore.enable": true,
     "[yaml]": {
+        "editor.tabSize": 2,
+        "editor.insertSpaces": true,
         "editor.defaultFormatter": "redhat.vscode-yaml",
         "editor.formatOnSave": true
     },
-    // "[*]": {
-    //     "": ""
-    // },
 
     // Gerenciamento de arquivos:
     "files.autoSave": "off",
@@ -44,5 +58,11 @@
     "workbench.tree.expandMode": "singleClick",
     "explorer.compactFolders": false,
     "redhat.telemetry.enabled": true,
-    "explorer.confirmDelete": false
+    "explorer.confirmDelete": false,
+
+    // Confiança de workspaces:
+    "security.workspace.trust.banner": "never",
+    "security.workspace.trust.enabled": false,
+    "security.workspace.trust.emptyWindow": false,
+    "security.workspace.trust.untrustedFiles": "open",
 }
